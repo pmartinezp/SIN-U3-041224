@@ -1,3 +1,3 @@
-Aquí se explica el proyecto inicial
-Primer cambio de readme
-Línea corregida
+Cambio inicial desde local
+
+Cambio después de clonar desde local 
